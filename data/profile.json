@@ -1,11 +1,11 @@
 {
   "login": "lymerin",
-  "updated": "2026-12-08T11:55:09.762Z",
+  "updated": "2026-12-09T12:54:48.195Z",
   "repositories": [
     {
       "key": "shenyu",
       "repository": "apache/shenyu",
-      "count": 33,
+      "count": 34,
       "prs": [
         {
           "number": 8091,
@@ -132,6 +132,12 @@
           "title": "fix(cache): release joined response buffer on cache misses",
           "url": "https://github.com/apache/shenyu/pull/7481",
           "mergedAt": "2026-10-08T06:35:09Z"
+        },
+        {
+          "number": 7450,
+          "title": "fix(eureka): sync upstream changes for existing instances",
+          "url": "https://github.com/apache/shenyu/pull/7450",
+          "mergedAt": "2026-12-08T13:40:50Z"
         },
         {
           "number": 7449,

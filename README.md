@@ -16,7 +16,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/apache/shenyu">Apache ShenYu</a> · 33 个已合并 PR</h3>
+      <h3><a href="https://github.com/apache/shenyu">Apache ShenYu</a> · 34 个已合并 PR</h3>
       <p>参与服务发现、配置同步、负载均衡和网关插件的修复，处理 AI 流式响应统计、日志采集生命周期及 CI / E2E 测试问题。</p>
       <a href="https://github.com/apache/shenyu/pulls?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Alymerin%20repo%3Aapache%2Fshenyu">查看贡献 →</a>
     </td>
@@ -40,7 +40,7 @@
   </tr>
 </table>
 
-<sub>以上只展示已合并的 PR，数量更新于 2026-12-08，点击链接可查看具体贡献。</sub>
+<sub>以上只展示已合并的 PR，数量更新于 2026-12-09，点击链接可查看具体贡献。</sub>
 
 ## 我在做什么
 
