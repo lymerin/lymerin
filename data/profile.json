@@ -1,12 +1,24 @@
 {
   "login": "lymerin",
-  "updated": "2026-12-16T12:31:20.811Z",
+  "updated": "2026-12-17T07:22:40.074Z",
   "repositories": [
     {
       "key": "shenyu",
       "repository": "apache/shenyu",
-      "count": 34,
+      "count": 36,
       "prs": [
+        {
+          "number": 9124,
+          "title": "feat(admin): enforce single-writer Kubernetes scaling ownership and Deployment guards",
+          "url": "https://github.com/apache/shenyu/pull/9124",
+          "mergedAt": "2026-12-17T05:48:43Z"
+        },
+        {
+          "number": 9015,
+          "title": "feat(metrics,web,websocket): expose bounded gateway in-flight request and active stream metrics",
+          "url": "https://github.com/apache/shenyu/pull/9015",
+          "mergedAt": "2026-12-17T05:45:02Z"
+        },
         {
           "number": 8091,
           "title": "fix(e2e): synchronize readiness and isolate prerequisite failures",
