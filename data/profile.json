@@ -1,12 +1,18 @@
 {
   "login": "lymerin",
-  "updated": "2026-12-18T06:44:17.837Z",
+  "updated": "2026-12-19T06:27:01.961Z",
   "repositories": [
     {
       "key": "shenyu",
       "repository": "apache/shenyu",
-      "count": 36,
+      "count": 39,
       "prs": [
+        {
+          "number": 9126,
+          "title": "feat(admin): add multi-rule scaling round evaluation, stabilization windows, and metric validation",
+          "url": "https://github.com/apache/shenyu/pull/9126",
+          "mergedAt": "2026-12-19T00:36:39Z"
+        },
         {
           "number": 9124,
           "title": "feat(admin): enforce single-writer Kubernetes scaling ownership and Deployment guards",
@@ -14,10 +20,22 @@
           "mergedAt": "2026-12-17T05:48:43Z"
         },
         {
+          "number": 9044,
+          "title": "feat(web,metrics): add gateway graceful drain lifecycle and thread-pool metrics",
+          "url": "https://github.com/apache/shenyu/pull/9044",
+          "mergedAt": "2026-12-19T00:35:39Z"
+        },
+        {
           "number": 9015,
           "title": "feat(metrics,web,websocket): expose bounded gateway in-flight request and active stream metrics",
           "url": "https://github.com/apache/shenyu/pull/9015",
           "mergedAt": "2026-12-17T05:45:02Z"
+        },
+        {
+          "number": 8796,
+          "title": "feat(loadbalancer): support IPv6 upstream check parsing and optional instanceId identity isolation",
+          "url": "https://github.com/apache/shenyu/pull/8796",
+          "mergedAt": "2026-12-19T00:30:52Z"
         },
         {
           "number": 8091,
