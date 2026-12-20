@@ -1,12 +1,18 @@
 {
   "login": "lymerin",
-  "updated": "2026-12-19T17:01:56.286Z",
+  "updated": "2026-12-20T06:34:01.985Z",
   "repositories": [
     {
       "key": "shenyu",
       "repository": "apache/shenyu",
-      "count": 40,
+      "count": 41,
       "prs": [
+        {
+          "number": 9169,
+          "title": "feat(admin): add Pod discovery and tightened Pod regex matching for gateway metrics",
+          "url": "https://github.com/apache/shenyu/pull/9169",
+          "mergedAt": "2026-12-20T02:14:53Z"
+        },
         {
           "number": 9126,
           "title": "feat(admin): add multi-rule scaling round evaluation, stabilization windows, and metric validation",
