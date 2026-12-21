@@ -19,7 +19,12 @@
   <img alt="开源社区贡献 · Open Source Contributions" src="./assets/oss-dark.svg" width="100%">
 </picture>
 
-<p align="center"><a href="{{shenyu.url}}">apache/shenyu ({{shenyu.count}})</a> · <a href="{{octop.url}}">TencentCloud/Octop ({{octop.count}})</a> · <a href="{{browserskill.url}}">Tencent/BrowserSkill ({{browserskill.count}})</a> · <a href="{{opentelemetry.url}}">OpenTelemetry Java ({{opentelemetry.count}})</a></p>
+<p align="center">
+  <a href="{{shenyu.url}}"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-repo-shenyu-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-repo-shenyu-light.svg"><img alt="apache/shenyu ({{shenyu.count}})" src="./assets/btn-repo-shenyu-dark.svg" height="32"></picture></a>&nbsp;
+  <a href="{{octop.url}}"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-repo-octop-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-repo-octop-light.svg"><img alt="TencentCloud/Octop ({{octop.count}})" src="./assets/btn-repo-octop-dark.svg" height="32"></picture></a>&nbsp;
+  <a href="{{browserskill.url}}"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-repo-browserskill-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-repo-browserskill-light.svg"><img alt="Tencent/BrowserSkill ({{browserskill.count}})" src="./assets/btn-repo-browserskill-dark.svg" height="32"></picture></a>&nbsp;
+  <a href="{{opentelemetry.url}}"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-repo-opentelemetry-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-repo-opentelemetry-light.svg"><img alt="OpenTelemetry Java ({{opentelemetry.count}})" src="./assets/btn-repo-opentelemetry-dark.svg" height="32"></picture></a>
+</p>
 
 <details>
 <summary>展开查看 3 大核心专题与全部代表 PR（17 篇）</summary>

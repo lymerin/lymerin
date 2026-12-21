@@ -352,6 +352,10 @@ export function render(snapshot, template) {
     assets[`btn-all-${theme}.svg`] = button(palette, `全部已合并 PR (${data.total.count})`);
     assets[`btn-github-${theme}.svg`] = button(palette, 'GitHub');
     assets[`btn-blog-${theme}.svg`] = button(palette, '博客 · lymerinblog.z7.web.core.windows.net/zh-cn/ →', { accent: true });
+    assets[`btn-repo-shenyu-${theme}.svg`] = button(palette, `apache/shenyu (${data.shenyu.count})`);
+    assets[`btn-repo-octop-${theme}.svg`] = button(palette, `TencentCloud/Octop (${data.octop.count})`);
+    assets[`btn-repo-browserskill-${theme}.svg`] = button(palette, `Tencent/BrowserSkill (${data.browserskill.count})`);
+    assets[`btn-repo-opentelemetry-${theme}.svg`] = button(palette, `OpenTelemetry Java (${data.opentelemetry.count})`);
   }
   return { readme, assets };
 }
