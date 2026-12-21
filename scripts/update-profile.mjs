@@ -192,7 +192,8 @@ function hero(p, data) {
   add(`<defs><radialGradient id="glow" cx="92%" cy="8%" r="65%"><stop offset="0" stop-color="${p.glow}" stop-opacity="0.22"/><stop offset="1" stop-color="${p.glow}" stop-opacity="0"/></radialGradient></defs>`);
   rect(1.2, 1.2, 497.6, 225.6, 'url(#glow)', 'none', 11);
   text(28, 54, 'Lymerin', { size: 38, weight: 700, maxWidth: 180 });
-  text(216, 52, '@lymerin', { size: 14, color: p.dim, font: mono });
+  const handleX = Math.ceil(28 + textWidth('Lymerin', 38)) + 8;
+  text(handleX, 52, '@lymerin', { size: 14, color: p.dim, font: mono });
   rect(28, 72, 158, 36, p.surface, p.strong, 9);
   text(107, 95, '厦门大学 · XMU', { size: 14.5, weight: 700, anchor: 'middle', maxWidth: 142 });
   rect(198, 72, 232, 36, p.green, p.green, 9, 'fill-opacity="0.10" stroke-opacity="0.60" stroke-width="1.3"');
@@ -210,7 +211,7 @@ function hero(p, data) {
   text(538, 120, '已合并 PR · Merged', { color: p.muted, maxWidth: 136 });
   text(686, 120, '合入代码 · Lines', { color: p.muted, maxWidth: 148 });
   line(538, 134, 834);
-  text(538, 156, `Apache ShenYu: ${shenyu.count} PRs · ${shenyu.starsShort} stars`, { font: mono, maxWidth: 296 });
+  text(538, 156, `Apache ShenYu: ${shenyu.count} PRs · ${shenyu.starsShort} stars`, { weight: 500, maxWidth: 296 });
   text(538, 179, `覆盖 4 个上游项目 · ${total.starsShort} stars`, { color: p.muted, maxWidth: 296 });
   text(538, 202, `近一年活跃: ${activity.commits} Commits / ${activity.prs} PRs`, { color: p.dim, maxWidth: 296 });
   return s.finish();
@@ -231,9 +232,10 @@ function oss(p, data) {
   text(22, 35, 'apache/shenyu', { size: 17, weight: 600, maxWidth: 158 });
   const badge = `${shenyu.count} merged`;
   const badgeWidth = Math.max(94, textWidth(badge, 12) + 20);
-  rect(190, 15, badgeWidth, 28, p.surface, p.border, 6);
-  text(190 + badgeWidth / 2, 34, badge, { anchor: 'middle', color: p.muted, maxWidth: badgeWidth - 16 });
-  const statsEnd = 190 + badgeWidth + 24 + textWidth(`+${number(shenyu.additions)}/-${number(shenyu.deletions)}`, 12);
+  const badgeX = Math.ceil(22 + textWidth('apache/shenyu', 17)) + 12;
+  rect(badgeX, 15, badgeWidth, 28, p.surface, p.border, 6);
+  text(badgeX + badgeWidth / 2, 34, badge, { anchor: 'middle', color: p.muted, maxWidth: badgeWidth - 16 });
+  const statsEnd = badgeX + badgeWidth + 24 + textWidth(`+${number(shenyu.additions)}/-${number(shenyu.deletions)}`, 12);
   diff(statsEnd, 34, shenyu.additions, shenyu.deletions);
   text(838, 34, `${shenyu.starsShort} stars`, { anchor: 'end', font: mono, color: p.dim, maxWidth: 140 });
   text(22, 76, '推进 Kubernetes 网关弹性扩缩容：数据面指标与优雅排空、控制面单写者与多规则稳定窗口。', { size: 13, color: p.muted, maxWidth: 816 });

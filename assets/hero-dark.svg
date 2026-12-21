@@ -5,7 +5,7 @@
 <defs><radialGradient id="glow" cx="92%" cy="8%" r="65%"><stop offset="0" stop-color="#3b82f6" stop-opacity="0.22"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient></defs>
 <rect x="1.2" y="1.2" width="497.6" height="225.6" rx="11" fill="url(#glow)" stroke="none" />
 <text x="28" y="54" font-size="38" font-weight="700" fill="#fafafa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">Lymerin</text>
-<text x="216" y="52" font-size="14" font-weight="400" fill="#71717a" text-anchor="start" font-family="Cascadia Code, Consolas, Menlo, monospace">@lymerin</text>
+<text x="201" y="52" font-size="14" font-weight="400" fill="#71717a" text-anchor="start" font-family="Cascadia Code, Consolas, Menlo, monospace">@lymerin</text>
 <rect x="28" y="72" width="158" height="36" rx="9" fill="#0a0a0a" stroke="#3f3f46" />
 <text x="107" y="95" font-size="14.5" font-weight="700" fill="#fafafa" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">厦门大学 · XMU</text>
 <rect x="198" y="72" width="232" height="36" rx="9" fill="#3fb950" stroke="#3fb950" fill-opacity="0.10" stroke-opacity="0.60" stroke-width="1.3"/>
@@ -22,7 +22,7 @@
 <text x="538" y="120" font-size="12" font-weight="400" fill="#a1a1aa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">已合并 PR · Merged</text>
 <text x="686" y="120" font-size="12" font-weight="400" fill="#a1a1aa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">合入代码 · Lines</text>
 <line x1="538" y1="134" x2="834" y2="134" stroke="#262626"/>
-<text x="538" y="156" font-size="12" font-weight="400" fill="#fafafa" text-anchor="start" font-family="Cascadia Code, Consolas, Menlo, monospace">Apache ShenYu: 42 PRs · 9.0k stars</text>
+<text x="538" y="156" font-size="12" font-weight="500" fill="#fafafa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">Apache ShenYu: 42 PRs · 9.0k stars</text>
 <text x="538" y="179" font-size="12" font-weight="400" fill="#a1a1aa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">覆盖 4 个上游项目 · 36.6k stars</text>
 <text x="538" y="202" font-size="12" font-weight="400" fill="#71717a" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">近一年活跃: 341 Commits / 88 PRs</text>
 </svg>

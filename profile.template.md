@@ -4,12 +4,7 @@
   <img alt="Lymerin Profile Hero" src="./assets/hero-dark.svg" width="100%">
 </picture>
 
-<table width="100%">
-  <tr>
-    <td align="left"><a href="{{shenyu.url}}">Apache ShenYu ({{shenyu.count}} PRs)</a> · <a href="{{all.url}}">全部已合并 PR ({{total.count}})</a> · <a href="https://github.com/lymerin">GitHub</a></td>
-    <td align="right"><a href="https://lymerinblog.z7.web.core.windows.net/zh-cn/">博客 · lymerinblog.z7.web.core.windows.net/zh-cn/ →</a></td>
-  </tr>
-</table>
+<p align="center"><a href="{{shenyu.url}}">Apache ShenYu ({{shenyu.count}} PRs)</a> · <a href="{{all.url}}">全部已合并 PR ({{total.count}})</a> · <a href="https://github.com/lymerin">GitHub</a> · <a href="https://lymerinblog.z7.web.core.windows.net/zh-cn/">博客 · lymerinblog.z7.web.core.windows.net/zh-cn/ →</a></p>
 
 ### 01 / 开源社区贡献 · OPEN SOURCE CONTRIBUTIONS
 
@@ -22,7 +17,7 @@
 <p align="center"><a href="{{shenyu.url}}">apache/shenyu ({{shenyu.count}})</a> · <a href="{{octop.url}}">TencentCloud/Octop ({{octop.count}})</a> · <a href="{{browserskill.url}}">Tencent/BrowserSkill ({{browserskill.count}})</a> · <a href="{{opentelemetry.url}}">OpenTelemetry Java ({{opentelemetry.count}})</a></p>
 
 <details>
-<summary>展开查看 3 大核心专题与全部代表 PR · Expand all tracks</summary>
+<summary>展开查看 3 大核心专题与全部代表 PR（17 篇）</summary>
 
 **Kubernetes 网关弹性扩缩容 · Gateway autoscaling**
 

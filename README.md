@@ -4,12 +4,7 @@
   <img alt="Lymerin Profile Hero" src="./assets/hero-dark.svg" width="100%">
 </picture>
 
-<table width="100%">
-  <tr>
-    <td align="left"><a href="https://github.com/apache/shenyu/pulls?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Alymerin%20repo%3Aapache%2Fshenyu">Apache ShenYu (42 PRs)</a> · <a href="https://github.com/pulls?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Alymerin%20repo%3Aapache%2Fshenyu%20repo%3ATencent%2FBrowserSkill%20repo%3ATencentCloud%2FOctop%20repo%3Aopen-telemetry%2Fopentelemetry-java-instrumentation">全部已合并 PR (46)</a> · <a href="https://github.com/lymerin">GitHub</a></td>
-    <td align="right"><a href="https://lymerinblog.z7.web.core.windows.net/zh-cn/">博客 · lymerinblog.z7.web.core.windows.net/zh-cn/ →</a></td>
-  </tr>
-</table>
+<p align="center"><a href="https://github.com/apache/shenyu/pulls?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Alymerin%20repo%3Aapache%2Fshenyu">Apache ShenYu (42 PRs)</a> · <a href="https://github.com/pulls?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Alymerin%20repo%3Aapache%2Fshenyu%20repo%3ATencent%2FBrowserSkill%20repo%3ATencentCloud%2FOctop%20repo%3Aopen-telemetry%2Fopentelemetry-java-instrumentation">全部已合并 PR (46)</a> · <a href="https://github.com/lymerin">GitHub</a> · <a href="https://lymerinblog.z7.web.core.windows.net/zh-cn/">博客 · lymerinblog.z7.web.core.windows.net/zh-cn/ →</a></p>
 
 ### 01 / 开源社区贡献 · OPEN SOURCE CONTRIBUTIONS
 
@@ -22,7 +17,7 @@
 <p align="center"><a href="https://github.com/apache/shenyu/pulls?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Alymerin%20repo%3Aapache%2Fshenyu">apache/shenyu (42)</a> · <a href="https://github.com/TencentCloud/Octop/pulls?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Alymerin%20repo%3ATencentCloud%2FOctop">TencentCloud/Octop (1)</a> · <a href="https://github.com/Tencent/BrowserSkill/pulls?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Alymerin%20repo%3ATencent%2FBrowserSkill">Tencent/BrowserSkill (2)</a> · <a href="https://github.com/open-telemetry/opentelemetry-java-instrumentation/pulls?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Alymerin%20repo%3Aopen-telemetry%2Fopentelemetry-java-instrumentation">OpenTelemetry Java (1)</a></p>
 
 <details>
-<summary>展开查看 3 大核心专题与全部代表 PR · Expand all tracks</summary>
+<summary>展开查看 3 大核心专题与全部代表 PR（17 篇）</summary>
 
 **Kubernetes 网关弹性扩缩容 · Gateway autoscaling**
 

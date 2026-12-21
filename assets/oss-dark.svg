@@ -3,11 +3,11 @@
 <title id="title">开源社区贡献 · Open Source Contributions</title>
 <rect x="0.6" y="0.6" width="858.8" height="234.8" rx="12" fill="#111111" stroke="#3f3f46" />
 <text x="22" y="35" font-size="17" font-weight="600" fill="#fafafa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">apache/shenyu</text>
-<rect x="190" y="15" width="94" height="28" rx="6" fill="#0a0a0a" stroke="#262626" />
-<text x="237" y="34" font-size="12" font-weight="400" fill="#a1a1aa" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">42 merged</text>
-<text x="412.15999999999997" y="34" font-size="12" font-weight="400" fill="#f85149" text-anchor="end" font-family="Cascadia Code, Consolas, Menlo, monospace">-1,841</text>
-<text x="363.52" y="34" font-size="12" font-weight="400" fill="#71717a" text-anchor="end" font-family="Cascadia Code, Consolas, Menlo, monospace">/</text>
-<text x="351.52" y="34" font-size="12" font-weight="400" fill="#3fb950" text-anchor="end" font-family="Cascadia Code, Consolas, Menlo, monospace">+17,682</text>
+<rect x="172" y="15" width="94" height="28" rx="6" fill="#0a0a0a" stroke="#262626" />
+<text x="219" y="34" font-size="12" font-weight="400" fill="#a1a1aa" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">42 merged</text>
+<text x="394.15999999999997" y="34" font-size="12" font-weight="400" fill="#f85149" text-anchor="end" font-family="Cascadia Code, Consolas, Menlo, monospace">-1,841</text>
+<text x="345.52" y="34" font-size="12" font-weight="400" fill="#71717a" text-anchor="end" font-family="Cascadia Code, Consolas, Menlo, monospace">/</text>
+<text x="333.52" y="34" font-size="12" font-weight="400" fill="#3fb950" text-anchor="end" font-family="Cascadia Code, Consolas, Menlo, monospace">+17,682</text>
 <text x="838" y="34" font-size="12" font-weight="400" fill="#71717a" text-anchor="end" font-family="Cascadia Code, Consolas, Menlo, monospace">9.0k stars</text>
 <text x="22" y="76" font-size="13" font-weight="400" fill="#a1a1aa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">推进 Kubernetes 网关弹性扩缩容：数据面指标与优雅排空、控制面单写者与多规则稳定窗口。</text>
 <text x="22" y="98" font-size="13" font-weight="400" fill="#a1a1aa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">补齐 Pod 发现与活跃流缩容保护，持续修复 Failover、负载均衡、AI 网关与 CI/E2E 稳定性问题。</text>
