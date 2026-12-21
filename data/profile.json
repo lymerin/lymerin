@@ -1,12 +1,18 @@
 {
   "login": "lymerin",
-  "updated": "2026-12-20T06:34:01.985Z",
+  "updated": "2026-12-21T07:21:29.359Z",
   "repositories": [
     {
       "key": "shenyu",
       "repository": "apache/shenyu",
-      "count": 41,
+      "count": 42,
       "prs": [
+        {
+          "number": 9170,
+          "title": "feat(admin): block scale-down while gateway pods hold active streams",
+          "url": "https://github.com/apache/shenyu/pull/9170",
+          "mergedAt": "2026-12-20T23:46:56Z"
+        },
         {
           "number": 9169,
           "title": "feat(admin): add Pod discovery and tightened Pod regex matching for gateway metrics",
