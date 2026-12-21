@@ -29,11 +29,12 @@ function textBounds(svg) {
 
 function validateLayout(assets) {
   for (const [name, svg] of Object.entries(assets)) {
+    const width = Number(svg.match(/width="([\d.]+)"/)[1]);
     const height = Number(svg.match(/height="([\d.]+)"/)[1]);
     const bounds = textBounds(svg);
     for (const a of bounds) {
       assert(a.size >= 12, `${name}: small font`);
-      assert(a.left >= 0 && a.right <= 860.01 && a.top >= 0 && a.bottom <= height, `${name}: text outside viewport: ${a.value}`);
+      assert(a.left >= 0 && a.right <= width + 0.01 && a.top >= 0 && a.bottom <= height, `${name}: text outside viewport: ${a.value}`);
     }
     for (let i = 0; i < bounds.length; i++) {
       for (const b of bounds.slice(i + 1)) {
@@ -172,7 +173,7 @@ test('XML escaping, Unicode truncation, and unresolved placeholder assertion', (
 
 test('checked-in outputs have no emoji, prohibited name, unresolved values, or text collisions', () => {
   const names = readdirSync(new URL('../assets/', import.meta.url)).filter(name => name.endsWith('.svg'));
-  assert.equal(names.length, 6);
+  assert.equal(names.length, 14);
   const assets = Object.fromEntries(names.map(name => [name, readFileSync(new URL(`../assets/${name}`, import.meta.url), 'utf8')]));
   const docs = ['README.md', 'profile.template.md'].map(name => readFileSync(new URL(`../${name}`, import.meta.url), 'utf8'));
   for (const content of [...docs, ...Object.values(assets)]) {
