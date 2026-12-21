@@ -11,13 +11,17 @@
 
 </div>
 
+## 工作经历
+
+- **Shopee（虾皮）** · 实习生
+
 ## 开源贡献
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/apache/shenyu">Apache ShenYu</a> · 42 个已合并 PR</h3>
-      <p>参与服务发现、配置同步、负载均衡和网关插件的修复，处理 AI 流式响应统计、日志采集生命周期及 CI / E2E 测试问题。</p>
+      <p>近期参与 Kubernetes 网关自动扩缩容，补齐请求、长连接和连接池的 Prometheus 指标，完善多规则伸缩决策、优雅下线和活跃连接的缩容保护。此前也参与过服务发现、负载均衡和 E2E 测试相关修复。</p>
       <a href="https://github.com/apache/shenyu/pulls?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Alymerin%20repo%3Aapache%2Fshenyu">查看贡献 →</a>
     </td>
     <td width="50%" valign="top">
