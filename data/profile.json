@@ -1,308 +1,415 @@
 {
   "login": "lymerin",
-  "updated": "2026-12-21T17:24:57.979Z",
+  "updated": "2026-12-21T18:30:03.031Z",
+  "activity": {
+    "startedAt": "2025-12-20T16:00:00Z",
+    "endedAt": "2026-12-22T15:59:59Z",
+    "totalCommitContributions": 342,
+    "totalPullRequestContributions": 88,
+    "updated": "2026-12-21T18:30:03.031Z"
+  },
   "repositories": [
     {
       "key": "shenyu",
       "repository": "apache/shenyu",
+      "label": "apache/shenyu",
+      "stargazerCount": 8966,
       "count": 42,
       "prs": [
         {
           "number": 9170,
           "title": "feat(admin): block scale-down while gateway pods hold active streams",
           "url": "https://github.com/apache/shenyu/pull/9170",
-          "mergedAt": "2026-12-20T23:46:56Z"
+          "mergedAt": "2026-12-20T23:46:56Z",
+          "additions": 1998,
+          "deletions": 204
         },
         {
           "number": 9169,
           "title": "feat(admin): add Pod discovery and tightened Pod regex matching for gateway metrics",
           "url": "https://github.com/apache/shenyu/pull/9169",
-          "mergedAt": "2026-12-20T02:14:53Z"
-        },
-        {
-          "number": 9126,
-          "title": "feat(admin): add multi-rule scaling round evaluation, stabilization windows, and metric validation",
-          "url": "https://github.com/apache/shenyu/pull/9126",
-          "mergedAt": "2026-12-19T00:36:39Z"
-        },
-        {
-          "number": 9124,
-          "title": "feat(admin): enforce single-writer Kubernetes scaling ownership and Deployment guards",
-          "url": "https://github.com/apache/shenyu/pull/9124",
-          "mergedAt": "2026-12-17T05:48:43Z"
+          "mergedAt": "2026-12-20T02:14:53Z",
+          "additions": 1445,
+          "deletions": 24
         },
         {
           "number": 9085,
           "title": "feat(httpclient,metrics): expose HTTP client pool saturation and acquire outcome metrics",
           "url": "https://github.com/apache/shenyu/pull/9085",
-          "mergedAt": "2026-12-19T13:52:39Z"
+          "mergedAt": "2026-12-19T13:52:39Z",
+          "additions": 1579,
+          "deletions": 20
+        },
+        {
+          "number": 9126,
+          "title": "feat(admin): add multi-rule scaling round evaluation, stabilization windows, and metric validation",
+          "url": "https://github.com/apache/shenyu/pull/9126",
+          "mergedAt": "2026-12-19T00:36:39Z",
+          "additions": 1244,
+          "deletions": 112
         },
         {
           "number": 9044,
           "title": "feat(web,metrics): add gateway graceful drain lifecycle and thread-pool metrics",
           "url": "https://github.com/apache/shenyu/pull/9044",
-          "mergedAt": "2026-12-19T00:35:39Z"
-        },
-        {
-          "number": 9015,
-          "title": "feat(metrics,web,websocket): expose bounded gateway in-flight request and active stream metrics",
-          "url": "https://github.com/apache/shenyu/pull/9015",
-          "mergedAt": "2026-12-17T05:45:02Z"
+          "mergedAt": "2026-12-19T00:35:39Z",
+          "additions": 1124,
+          "deletions": 38
         },
         {
           "number": 8796,
           "title": "feat(loadbalancer): support IPv6 upstream check parsing and optional instanceId identity isolation",
           "url": "https://github.com/apache/shenyu/pull/8796",
-          "mergedAt": "2026-12-19T00:30:52Z"
+          "mergedAt": "2026-12-19T00:30:52Z",
+          "additions": 564,
+          "deletions": 21
         },
         {
-          "number": 8091,
-          "title": "fix(e2e): synchronize readiness and isolate prerequisite failures",
-          "url": "https://github.com/apache/shenyu/pull/8091",
-          "mergedAt": "2026-10-26T05:56:35Z"
+          "number": 9124,
+          "title": "feat(admin): enforce single-writer Kubernetes scaling ownership and Deployment guards",
+          "url": "https://github.com/apache/shenyu/pull/9124",
+          "mergedAt": "2026-12-17T05:48:43Z",
+          "additions": 1099,
+          "deletions": 49
         },
         {
-          "number": 7781,
-          "title": "fix(ci): retry Maven Central downloads and restore E2E cache",
-          "url": "https://github.com/apache/shenyu/pull/7781",
-          "mergedAt": "2026-10-19T01:20:48Z"
-        },
-        {
-          "number": 7777,
-          "title": "fix(httpclient): preserve failover with fixed retry backoff",
-          "url": "https://github.com/apache/shenyu/pull/7777",
-          "mergedAt": "2026-10-17T16:09:27Z"
-        },
-        {
-          "number": 7769,
-          "title": "fix(admin): restore empty namespace refreshes in cluster mode",
-          "url": "https://github.com/apache/shenyu/pull/7769",
-          "mergedAt": "2026-10-18T00:27:31Z"
-        },
-        {
-          "number": 7757,
-          "title": "fix(plugin): prevent corruption of URL-encoded RPC query and form par…",
-          "url": "https://github.com/apache/shenyu/pull/7757",
-          "mergedAt": "2026-10-19T01:33:24Z"
-        },
-        {
-          "number": 7745,
-          "title": "fix(plugin): prevent expired memory cache entries from accumulating",
-          "url": "https://github.com/apache/shenyu/pull/7745",
-          "mergedAt": "2026-10-19T01:29:11Z"
-        },
-        {
-          "number": 7730,
-          "title": "fix(ai): prevent token usage loss across streaming flush boundaries",
-          "url": "https://github.com/apache/shenyu/pull/7730",
-          "mergedAt": "2026-10-19T01:33:45Z"
-        },
-        {
-          "number": 7625,
-          "title": "fix(loadbalancer): preserve Dubbo upstream group and version identity",
-          "url": "https://github.com/apache/shenyu/pull/7625",
-          "mergedAt": "2026-10-17T12:47:47Z"
-        },
-        {
-          "number": 7610,
-          "title": "fix(admin): enforce unique data permission grants",
-          "url": "https://github.com/apache/shenyu/pull/7610",
-          "mergedAt": "2026-10-15T04:58:45Z"
-        },
-        {
-          "number": 7539,
-          "title": "fix(mqtt): fix duplicate startup and resource leaks on config updates",
-          "url": "https://github.com/apache/shenyu/pull/7539",
-          "mergedAt": "2026-10-11T14:34:36Z"
-        },
-        {
-          "number": 7537,
-          "title": "fix(mqtt): preserve binary payloads in MQTT retained messages",
-          "url": "https://github.com/apache/shenyu/pull/7537",
-          "mergedAt": "2026-10-10T17:30:58Z"
-        },
-        {
-          "number": 7535,
-          "title": "fix(ai): synchronize routing context after request path rewrite",
-          "url": "https://github.com/apache/shenyu/pull/7535",
-          "mergedAt": "2026-10-11T14:45:21Z"
-        },
-        {
-          "number": 7513,
-          "title": "fix(logging): fix logging not resuming after re-enabling with unchang…",
-          "url": "https://github.com/apache/shenyu/pull/7513",
-          "mergedAt": "2026-10-26T05:55:40Z"
-        },
-        {
-          "number": 7497,
-          "title": "fix(tcp): fix ignored proxy selector port and property updates",
-          "url": "https://github.com/apache/shenyu/pull/7497",
-          "mergedAt": "2026-10-10T01:54:42Z"
-        },
-        {
-          "number": 7495,
-          "title": "fix(common): wake producers after memory limit changes and reset",
-          "url": "https://github.com/apache/shenyu/pull/7495",
-          "mergedAt": "2026-10-10T08:47:35Z"
-        },
-        {
-          "number": 7489,
-          "title": "fix(httpclient): stop failover retrying the same failed upstream when…",
-          "url": "https://github.com/apache/shenyu/pull/7489",
-          "mergedAt": "2026-10-08T06:17:53Z"
-        },
-        {
-          "number": 7488,
-          "title": "fix(ai): prevent prompt configuration leaking across requests",
-          "url": "https://github.com/apache/shenyu/pull/7488",
-          "mergedAt": "2026-10-08T06:28:41Z"
-        },
-        {
-          "number": 7486,
-          "title": "fix(ai): preserve JSON array bodies in request transformer",
-          "url": "https://github.com/apache/shenyu/pull/7486",
-          "mergedAt": "2026-10-08T06:27:51Z"
-        },
-        {
-          "number": 7483,
-          "title": "fix(httpclient): handle missing upstream list during failover",
-          "url": "https://github.com/apache/shenyu/pull/7483",
-          "mergedAt": "2026-10-11T15:20:04Z"
-        },
-        {
-          "number": 7482,
-          "title": "fix(common): restore eager task queue offer policy",
-          "url": "https://github.com/apache/shenyu/pull/7482",
-          "mergedAt": "2026-10-11T08:37:31Z"
-        },
-        {
-          "number": 7481,
-          "title": "fix(cache): release joined response buffer on cache misses",
-          "url": "https://github.com/apache/shenyu/pull/7481",
-          "mergedAt": "2026-10-08T06:35:09Z"
+          "number": 9015,
+          "title": "feat(metrics,web,websocket): expose bounded gateway in-flight request and active stream metrics",
+          "url": "https://github.com/apache/shenyu/pull/9015",
+          "mergedAt": "2026-12-17T05:45:02Z",
+          "additions": 996,
+          "deletions": 8
         },
         {
           "number": 7450,
           "title": "fix(eureka): sync upstream changes for existing instances",
           "url": "https://github.com/apache/shenyu/pull/7450",
-          "mergedAt": "2026-12-08T13:40:50Z"
+          "mergedAt": "2026-12-08T13:40:50Z",
+          "additions": 736,
+          "deletions": 71
         },
         {
-          "number": 7449,
-          "title": "fix(common): prevent fallback loops with encoded query parameters",
-          "url": "https://github.com/apache/shenyu/pull/7449",
-          "mergedAt": "2026-10-08T06:28:04Z"
+          "number": 8091,
+          "title": "fix(e2e): synchronize readiness and isolate prerequisite failures",
+          "url": "https://github.com/apache/shenyu/pull/8091",
+          "mergedAt": "2026-10-26T05:56:35Z",
+          "additions": 1304,
+          "deletions": 211
         },
         {
-          "number": 7448,
-          "title": "fix(mcp): correctly merge fixed and dynamic query parameters",
-          "url": "https://github.com/apache/shenyu/pull/7448",
-          "mergedAt": "2026-10-08T06:28:15Z"
+          "number": 7513,
+          "title": "fix(logging): fix logging not resuming after re-enabling with unchang…",
+          "url": "https://github.com/apache/shenyu/pull/7513",
+          "mergedAt": "2026-10-26T05:55:40Z",
+          "additions": 252,
+          "deletions": 5
+        },
+        {
+          "number": 7730,
+          "title": "fix(ai): prevent token usage loss across streaming flush boundaries",
+          "url": "https://github.com/apache/shenyu/pull/7730",
+          "mergedAt": "2026-10-19T01:33:45Z",
+          "additions": 118,
+          "deletions": 20
+        },
+        {
+          "number": 7757,
+          "title": "fix(plugin): prevent corruption of URL-encoded RPC query and form par…",
+          "url": "https://github.com/apache/shenyu/pull/7757",
+          "mergedAt": "2026-10-19T01:33:24Z",
+          "additions": 35,
+          "deletions": 6
+        },
+        {
+          "number": 7745,
+          "title": "fix(plugin): prevent expired memory cache entries from accumulating",
+          "url": "https://github.com/apache/shenyu/pull/7745",
+          "mergedAt": "2026-10-19T01:29:11Z",
+          "additions": 88,
+          "deletions": 33
+        },
+        {
+          "number": 7781,
+          "title": "fix(ci): retry Maven Central downloads and restore E2E cache",
+          "url": "https://github.com/apache/shenyu/pull/7781",
+          "mergedAt": "2026-10-19T01:20:48Z",
+          "additions": 316,
+          "deletions": 18
+        },
+        {
+          "number": 7769,
+          "title": "fix(admin): restore empty namespace refreshes in cluster mode",
+          "url": "https://github.com/apache/shenyu/pull/7769",
+          "mergedAt": "2026-10-18T00:27:31Z",
+          "additions": 49,
+          "deletions": 8
+        },
+        {
+          "number": 7777,
+          "title": "fix(httpclient): preserve failover with fixed retry backoff",
+          "url": "https://github.com/apache/shenyu/pull/7777",
+          "mergedAt": "2026-10-17T16:09:27Z",
+          "additions": 181,
+          "deletions": 58
+        },
+        {
+          "number": 7625,
+          "title": "fix(loadbalancer): preserve Dubbo upstream group and version identity",
+          "url": "https://github.com/apache/shenyu/pull/7625",
+          "mergedAt": "2026-10-17T12:47:47Z",
+          "additions": 365,
+          "deletions": 28
+        },
+        {
+          "number": 7610,
+          "title": "fix(admin): enforce unique data permission grants",
+          "url": "https://github.com/apache/shenyu/pull/7610",
+          "mergedAt": "2026-10-15T04:58:45Z",
+          "additions": 229,
+          "deletions": 4
+        },
+        {
+          "number": 7483,
+          "title": "fix(httpclient): handle missing upstream list during failover",
+          "url": "https://github.com/apache/shenyu/pull/7483",
+          "mergedAt": "2026-10-11T15:20:04Z",
+          "additions": 67,
+          "deletions": 1
+        },
+        {
+          "number": 7535,
+          "title": "fix(ai): synchronize routing context after request path rewrite",
+          "url": "https://github.com/apache/shenyu/pull/7535",
+          "mergedAt": "2026-10-11T14:45:21Z",
+          "additions": 69,
+          "deletions": 0
+        },
+        {
+          "number": 7539,
+          "title": "fix(mqtt): fix duplicate startup and resource leaks on config updates",
+          "url": "https://github.com/apache/shenyu/pull/7539",
+          "mergedAt": "2026-10-11T14:34:36Z",
+          "additions": 492,
+          "deletions": 101
+        },
+        {
+          "number": 7482,
+          "title": "fix(common): restore eager task queue offer policy",
+          "url": "https://github.com/apache/shenyu/pull/7482",
+          "mergedAt": "2026-10-11T08:37:31Z",
+          "additions": 66,
+          "deletions": 5
+        },
+        {
+          "number": 7537,
+          "title": "fix(mqtt): preserve binary payloads in MQTT retained messages",
+          "url": "https://github.com/apache/shenyu/pull/7537",
+          "mergedAt": "2026-10-10T17:30:58Z",
+          "additions": 92,
+          "deletions": 40
+        },
+        {
+          "number": 7495,
+          "title": "fix(common): wake producers after memory limit changes and reset",
+          "url": "https://github.com/apache/shenyu/pull/7495",
+          "mergedAt": "2026-10-10T08:47:35Z",
+          "additions": 110,
+          "deletions": 5
+        },
+        {
+          "number": 7497,
+          "title": "fix(tcp): fix ignored proxy selector port and property updates",
+          "url": "https://github.com/apache/shenyu/pull/7497",
+          "mergedAt": "2026-10-10T01:54:42Z",
+          "additions": 441,
+          "deletions": 57
         },
         {
           "number": 7447,
           "title": "fix(admin): avoid double-prefixing cache keys in HTTP sync recovery",
           "url": "https://github.com/apache/shenyu/pull/7447",
-          "mergedAt": "2026-10-10T00:54:35Z"
-        },
-        {
-          "number": 7446,
-          "title": "fix(zookeeper): align instance registration and discovery paths",
-          "url": "https://github.com/apache/shenyu/pull/7446",
-          "mergedAt": "2026-10-08T06:36:42Z"
+          "mergedAt": "2026-10-10T00:54:35Z",
+          "additions": 60,
+          "deletions": 22
         },
         {
           "number": 7435,
           "title": "fix(etcd): prevent watcher leaks in selectInstances",
           "url": "https://github.com/apache/shenyu/pull/7435",
-          "mergedAt": "2026-10-08T06:40:41Z"
+          "mergedAt": "2026-10-08T06:40:41Z",
+          "additions": 97,
+          "deletions": 51
+        },
+        {
+          "number": 7446,
+          "title": "fix(zookeeper): align instance registration and discovery paths",
+          "url": "https://github.com/apache/shenyu/pull/7446",
+          "mergedAt": "2026-10-08T06:36:42Z",
+          "additions": 386,
+          "deletions": 23
+        },
+        {
+          "number": 7481,
+          "title": "fix(cache): release joined response buffer on cache misses",
+          "url": "https://github.com/apache/shenyu/pull/7481",
+          "mergedAt": "2026-10-08T06:35:09Z",
+          "additions": 50,
+          "deletions": 15
+        },
+        {
+          "number": 7488,
+          "title": "fix(ai): prevent prompt configuration leaking across requests",
+          "url": "https://github.com/apache/shenyu/pull/7488",
+          "mergedAt": "2026-10-08T06:28:41Z",
+          "additions": 59,
+          "deletions": 0
+        },
+        {
+          "number": 7448,
+          "title": "fix(mcp): correctly merge fixed and dynamic query parameters",
+          "url": "https://github.com/apache/shenyu/pull/7448",
+          "mergedAt": "2026-10-08T06:28:15Z",
+          "additions": 57,
+          "deletions": 8
+        },
+        {
+          "number": 7449,
+          "title": "fix(common): prevent fallback loops with encoded query parameters",
+          "url": "https://github.com/apache/shenyu/pull/7449",
+          "mergedAt": "2026-10-08T06:28:04Z",
+          "additions": 49,
+          "deletions": 1
+        },
+        {
+          "number": 7486,
+          "title": "fix(ai): preserve JSON array bodies in request transformer",
+          "url": "https://github.com/apache/shenyu/pull/7486",
+          "mergedAt": "2026-10-08T06:27:51Z",
+          "additions": 55,
+          "deletions": 38
+        },
+        {
+          "number": 7489,
+          "title": "fix(httpclient): stop failover retrying the same failed upstream when…",
+          "url": "https://github.com/apache/shenyu/pull/7489",
+          "mergedAt": "2026-10-08T06:17:53Z",
+          "additions": 101,
+          "deletions": 2
         },
         {
           "number": 7426,
           "title": "refactor(admin): remove unused deprecated registration lock subsystem",
           "url": "https://github.com/apache/shenyu/pull/7426",
-          "mergedAt": "2026-10-06T02:21:30Z"
+          "mergedAt": "2026-10-06T02:21:30Z",
+          "additions": 0,
+          "deletions": 418
         },
         {
           "number": 7425,
           "title": "fix(dubbo): preserve registry address when rewriting namespace",
           "url": "https://github.com/apache/shenyu/pull/7425",
-          "mergedAt": "2026-10-04T11:17:36Z"
-        },
-        {
-          "number": 7380,
-          "title": "fix(ci): handle k3s download failures and missing kubeconfig in install retries",
-          "url": "https://github.com/apache/shenyu/pull/7380",
-          "mergedAt": "2026-09-30T21:52:40Z"
-        },
-        {
-          "number": 7372,
-          "title": "fix: update ZooKeeper instance cache when the last child is removed",
-          "url": "https://github.com/apache/shenyu/pull/7372",
-          "mergedAt": "2026-09-29T17:07:31Z"
+          "mergedAt": "2026-10-04T11:17:36Z",
+          "additions": 69,
+          "deletions": 6
         },
         {
           "number": 7289,
           "title": "fix(discovery): remove stale gateway cache on upstream deletion",
           "url": "https://github.com/apache/shenyu/pull/7289",
-          "mergedAt": "2026-09-30T22:27:47Z"
+          "mergedAt": "2026-09-30T22:27:47Z",
+          "additions": 833,
+          "deletions": 45
+        },
+        {
+          "number": 7380,
+          "title": "fix(ci): handle k3s download failures and missing kubeconfig in install retries",
+          "url": "https://github.com/apache/shenyu/pull/7380",
+          "mergedAt": "2026-09-30T21:52:40Z",
+          "additions": 151,
+          "deletions": 20
+        },
+        {
+          "number": 7372,
+          "title": "fix: update ZooKeeper instance cache when the last child is removed",
+          "url": "https://github.com/apache/shenyu/pull/7372",
+          "mergedAt": "2026-09-29T17:07:31Z",
+          "additions": 13,
+          "deletions": 6
         },
         {
           "number": 7012,
           "title": "fix: prevent duplicate TCP bootstrap server creation",
           "url": "https://github.com/apache/shenyu/pull/7012",
-          "mergedAt": "2026-09-02T14:16:17Z"
+          "mergedAt": "2026-09-02T14:16:17Z",
+          "additions": 383,
+          "deletions": 36
         },
         {
           "number": 6909,
           "title": "[ISSUE #6781] Fix stale proxy selector data after empty HTTP refresh.",
           "url": "https://github.com/apache/shenyu/pull/6909",
-          "mergedAt": "2026-08-14T13:46:33Z"
+          "mergedAt": "2026-08-14T13:46:33Z",
+          "additions": 260,
+          "deletions": 3
         }
       ]
     },
     {
       "key": "browserskill",
       "repository": "Tencent/BrowserSkill",
+      "label": "Tencent/BrowserSkill",
+      "stargazerCount": 11178,
       "count": 2,
       "prs": [
         {
           "number": 362,
           "title": "fix(download): detect ignored transfer directory",
           "url": "https://github.com/Tencent/BrowserSkill/pull/362",
-          "mergedAt": "2026-10-08T06:40:18Z"
+          "mergedAt": "2026-10-08T06:40:18Z",
+          "additions": 100,
+          "deletions": 6
         },
         {
           "number": 311,
           "title": "fix(input): harden readiness around persistent background leases",
           "url": "https://github.com/Tencent/BrowserSkill/pull/311",
-          "mergedAt": "2026-09-29T08:12:29Z"
+          "mergedAt": "2026-09-29T08:12:29Z",
+          "additions": 181,
+          "deletions": 8
         }
       ]
     },
     {
       "key": "octop",
       "repository": "TencentCloud/Octop",
+      "label": "TencentCloud/Octop",
+      "stargazerCount": 13736,
       "count": 1,
       "prs": [
         {
           "number": 1576,
           "title": "fix(update): repair in-app upgrade installation and version verification",
           "url": "https://github.com/TencentCloud/Octop/pull/1576",
-          "mergedAt": "2026-10-08T06:38:09Z"
+          "mergedAt": "2026-10-08T06:38:09Z",
+          "additions": 1180,
+          "deletions": 82
         }
       ]
     },
     {
       "key": "opentelemetry",
       "repository": "open-telemetry/opentelemetry-java-instrumentation",
+      "label": "OpenTelemetry Java",
+      "stargazerCount": 2679,
       "count": 1,
       "prs": [
         {
           "number": 19732,
           "title": "Fix duplicate process telemetry for Spring Rabbit listeners",
           "url": "https://github.com/open-telemetry/opentelemetry-java-instrumentation/pull/19732",
-          "mergedAt": "2026-09-02T21:27:10Z"
+          "mergedAt": "2026-09-02T21:27:10Z",
+          "additions": 955,
+          "deletions": 165
         }
       ]
     }

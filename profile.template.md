@@ -1,76 +1,49 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Lymerin Profile Hero" src="./assets/hero-dark.svg" width="100%">
+</picture>
 
-# Hi, I'm Lymerin 👋
-
-### Java 后端 · API 网关 · AI Agent
-
-厦门大学在读，参与 [Apache ShenYu](https://github.com/apache/shenyu) 等开源项目。<br>
-主要写 Java 后端，也在学习 Agent 工程，把开源实践和学习笔记记录在[博客](https://lymerinblog.z7.web.core.windows.net/zh-cn/)里。
-
-[![Follow](https://img.shields.io/github/followers/lymerin?style=for-the-badge&logo=github&label=Follow&color=181717)](https://github.com/lymerin?tab=followers) [![Blog](https://img.shields.io/badge/Blog-Lymerin-0ea5e9?style=for-the-badge&logo=readme&logoColor=white)](https://lymerinblog.z7.web.core.windows.net/zh-cn/)
-
-</div>
-
-## 工作经历
-
-- **Shopee（虾皮）** · 实习生
-
-## 开源贡献
-
-<table>
+<table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/apache/shenyu">Apache ShenYu</a> · {{shenyu.count}} 个已合并 PR</h3>
-      <p>近期参与 Kubernetes 网关自动扩缩容，补齐请求、长连接和连接池的 Prometheus 指标，完善多规则伸缩决策、优雅下线和活跃连接的缩容保护。此前也参与过服务发现、负载均衡和 E2E 测试相关修复。</p>
-      <a href="{{shenyu.url}}">查看贡献 →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Tencent/BrowserSkill">BrowserSkill</a> · {{browserskill.count}} 个已合并 PR</h3>
-      <p>修复后台会话持续占用时的输入就绪检查，以及浏览器未采用指定下载目录时的检测和提示。</p>
-      <a href="{{browserskill.url}}">查看贡献 →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/TencentCloud/Octop">Octop</a> · {{octop.count}} 个已合并 PR</h3>
-      <p>修复应用内升级的安装流程和版本验证，让升级结果能够正确反映实际运行的版本。</p>
-      <a href="{{octop.url}}">查看贡献 →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/open-telemetry/opentelemetry-java-instrumentation">OpenTelemetry Java</a> · {{opentelemetry.count}} 个已合并 PR</h3>
-      <p>修复 Spring Rabbit 监听器重复生成 process 遥测的问题，避免同一次消息处理被重复记录。</p>
-      <a href="{{opentelemetry.url}}">查看贡献 →</a>
-    </td>
+    <td align="left"><a href="{{shenyu.url}}">Apache ShenYu ({{shenyu.count}} PRs)</a> · <a href="{{all.url}}">全部已合并 PR ({{total.count}})</a> · <a href="https://github.com/lymerin">GitHub</a></td>
+    <td align="right"><a href="https://lymerinblog.z7.web.core.windows.net/zh-cn/">博客 · lymerinblog.z7.web.core.windows.net/zh-cn/ →</a></td>
   </tr>
 </table>
 
-<sub>以上只展示已合并的 PR，数量更新于 {{verified.date}}，点击链接可查看具体贡献。</sub>
+### 01 / 开源社区贡献 · OPEN SOURCE CONTRIBUTIONS
 
-## 我在做什么
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/oss-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/oss-light.svg">
+  <img alt="开源社区贡献 · Open Source Contributions" src="./assets/oss-dark.svg" width="100%">
+</picture>
 
-- **Java 后端**：使用 Spring Boot 开发服务，关注请求处理、配置管理、缓存和并发问题。
-- **网关与服务治理**：通过 ShenYu 的贡献理解服务发现、配置同步、负载均衡、日志和故障重试。
-- **AI Agent**：学习 Agent Loop、上下文工程、MCP 工具调用与评估，并记录自己的理解和实践。
-- **CI 与测试**：复现问题、补充回归测试，处理 Maven 构建、GitHub Actions 和 Docker E2E 测试中的故障。
-- **技术写作**：整理 Issue 排查、修改方案和 Review 过程，也把 Agent 学习笔记发布到[博客](https://lymerinblog.z7.web.core.windows.net/zh-cn/)。
+<p align="center"><a href="{{shenyu.url}}">apache/shenyu ({{shenyu.count}})</a> · <a href="{{octop.url}}">TencentCloud/Octop ({{octop.count}})</a> · <a href="{{browserskill.url}}">Tencent/BrowserSkill ({{browserskill.count}})</a> · <a href="{{opentelemetry.url}}">OpenTelemetry Java ({{opentelemetry.count}})</a></p>
 
-## GitHub 统计
+<details>
+<summary>展开查看 3 大核心专题与全部代表 PR · Expand all tracks</summary>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api?username=lymerin&amp;theme=calm&amp;show_icons=true&amp;include_all_commits=true&amp;hide=prs%2Ccontribs&amp;disable_animations=true">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-one-bice.vercel.app/api?username=lymerin&amp;show_icons=true&amp;include_all_commits=true&amp;hide=prs%2Ccontribs&amp;disable_animations=true">
-    <img src="https://github-readme-stats-one-bice.vercel.app/api?username=lymerin&amp;show_icons=true&amp;include_all_commits=true&amp;hide=prs%2Ccontribs&amp;disable_animations=true" alt="Lymerin 的 GitHub 统计" height="185">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=lymerin&amp;theme=calm&amp;layout=compact&amp;langs_count=6&amp;disable_animations=true&amp;custom_title=Languages%20in%20my%20repos">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=lymerin&amp;layout=compact&amp;langs_count=6&amp;disable_animations=true&amp;custom_title=Languages%20in%20my%20repos">
-    <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=lymerin&amp;layout=compact&amp;langs_count=6&amp;disable_animations=true&amp;custom_title=Languages%20in%20my%20repos" alt="个人公开非 Fork 仓库的语言分布" height="185">
-  </picture>
-</div>
+**Kubernetes 网关弹性扩缩容 · Gateway autoscaling**
 
-<p align="center"><sub>语言比例来自个人公开非 Fork 仓库的代码量，不包含上方开源项目中的贡献。</sub></p>
+从数据面指标到控制面决策：请求与活跃流指标 [#9015](https://github.com/apache/shenyu/pull/9015)、优雅排空与线程池指标 [#9044](https://github.com/apache/shenyu/pull/9044)、HTTP 连接池饱和度 [#9085](https://github.com/apache/shenyu/pull/9085)、单写者伸缩所有权 [#9124](https://github.com/apache/shenyu/pull/9124)、多规则评估与稳定窗口 [#9126](https://github.com/apache/shenyu/pull/9126)、Pod 发现与正则匹配 [#9169](https://github.com/apache/shenyu/pull/9169)、活跃流缩容保护 [#9170](https://github.com/apache/shenyu/pull/9170)。
 
-## 技术栈
+**高并发流量治理与协议健壮性 · Traffic resilience**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=000) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+修复 Failover 重试 [#7489](https://github.com/apache/shenyu/pull/7489) 与固定退避策略 [#7777](https://github.com/apache/shenyu/pull/7777)，完善 IPv6 与实例身份隔离 [#8796](https://github.com/apache/shenyu/pull/8796)、Dubbo 上游分组与版本标识 [#7625](https://github.com/apache/shenyu/pull/7625)，处理 MQTT 配置更新中的重复启动和资源泄漏 [#7539](https://github.com/apache/shenyu/pull/7539)。
+
+**AI 网关、缓存与交付稳定性 · AI gateway & reliability**
+
+修复流式 token 用量丢失 [#7730](https://github.com/apache/shenyu/pull/7730)、跨请求 prompt 配置泄漏 [#7488](https://github.com/apache/shenyu/pull/7488)、集群空命名空间刷新 [#7769](https://github.com/apache/shenyu/pull/7769)、过期内存缓存累积 [#7745](https://github.com/apache/shenyu/pull/7745)，完善 E2E 就绪同步与前置故障隔离 [#8091](https://github.com/apache/shenyu/pull/8091)。
+
+</details>
+
+### 02 / 贡献分布与技术栈 · DISTRIBUTION & TECH STACK
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bottom-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/bottom-light.svg">
+  <img alt="贡献分布与技术栈 · Distribution & Tech Stack" src="./assets/bottom-dark.svg" width="100%">
+</picture>
+
+<sub>仅统计公开已合并 PR · 更新于 {{verified.date}} · <a href="https://lymerinblog.z7.web.core.windows.net/zh-cn/">lymerinblog.z7.web.core.windows.net</a></sub>

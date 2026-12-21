@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="214" viewBox="0 0 860 214" role="img" aria-labelledby="title">
+<title id="title">贡献分布与技术栈 · Distribution &amp; Tech Stack</title>
+<rect x="0.6" y="0.6" width="420.8" height="212.8" rx="12" fill="#111111" stroke="#262626" />
+<text x="22" y="32" font-size="12.5" font-weight="600" fill="#a1a1aa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">各仓库合入代码占比 · MERGED ADDITIONS</text>
+<rect x="22" y="51" width="378" height="10" rx="5" fill="#262626" stroke="none" />
+<defs><clipPath id="bar"><rect x="22" y="51" width="378" height="10" rx="5"/></clipPath></defs>
+<rect x="22" y="51" width="332.56025475171657" height="10" rx="0" fill="#fafafa" stroke="none" clip-path="url(#bar)"/>
+<rect x="22" y="83" width="10" height="10" rx="2" fill="#fafafa" stroke="none" />
+<text x="40" y="92" font-size="12" font-weight="400" fill="#fafafa" text-anchor="start" font-family="Cascadia Code, Consolas, Menlo, monospace">apache/shenyu</text>
+<text x="400" y="92" font-size="12" font-weight="400" fill="#a1a1aa" text-anchor="end" font-family="Cascadia Code, Consolas, Menlo, monospace">88.0% (+17,682)</text>
+<rect x="354.56025475171657" y="51" width="22.193253060005972" height="10" rx="0" fill="#a1a1aa" stroke="none" clip-path="url(#bar)"/>
+<rect x="22" y="113" width="10" height="10" rx="2" fill="#a1a1aa" stroke="none" />
+<text x="40" y="122" font-size="12" font-weight="400" fill="#fafafa" text-anchor="start" font-family="Cascadia Code, Consolas, Menlo, monospace">TencentCloud/Octop</text>
+<text x="400" y="122" font-size="12" font-weight="400" fill="#a1a1aa" text-anchor="end" font-family="Cascadia Code, Consolas, Menlo, monospace">5.9% (+1,180)</text>
+<rect x="376.75350781172256" y="51" width="17.961488705343815" height="10" rx="0" fill="#71717a" stroke="none" clip-path="url(#bar)"/>
+<rect x="22" y="143" width="10" height="10" rx="2" fill="#71717a" stroke="none" />
+<text x="40" y="152" font-size="12" font-weight="400" fill="#fafafa" text-anchor="start" font-family="Cascadia Code, Consolas, Menlo, monospace">opentelemetry-java</text>
+<text x="400" y="152" font-size="12" font-weight="400" fill="#a1a1aa" text-anchor="end" font-family="Cascadia Code, Consolas, Menlo, monospace">4.8% (+955)</text>
+<rect x="394.71499651706637" y="51" width="5.285003482933625" height="10" rx="0" fill="#3f3f46" stroke="none" clip-path="url(#bar)"/>
+<rect x="22" y="173" width="10" height="10" rx="2" fill="#3f3f46" stroke="none" />
+<text x="40" y="182" font-size="12" font-weight="400" fill="#fafafa" text-anchor="start" font-family="Cascadia Code, Consolas, Menlo, monospace">Tencent/BrowserSkill</text>
+<text x="400" y="182" font-size="12" font-weight="400" fill="#a1a1aa" text-anchor="end" font-family="Cascadia Code, Consolas, Menlo, monospace">1.4% (+281)</text>
+<rect x="438.6" y="0.6" width="420.8" height="212.8" rx="12" fill="#111111" stroke="#262626" />
+<text x="460" y="32" font-size="12.5" font-weight="600" fill="#a1a1aa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">技术栈 · TECH STACK</text>
+<text x="460" y="60" font-size="12" font-weight="400" fill="#a1a1aa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">后端与网关 · BACKEND &amp; GATEWAY</text>
+<rect x="460" y="69" width="88.39999999999999" height="24" rx="5" fill="#0a0a0a" stroke="#262626" />
+<text x="504.2" y="85" font-size="12" font-weight="400" fill="#fafafa" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">Java 17/21</text>
+<rect x="554.4" y="69" width="95.83999999999999" height="24" rx="5" fill="#0a0a0a" stroke="#262626" />
+<text x="602.3199999999999" y="85" font-size="12" font-weight="400" fill="#fafafa" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">Spring Boot</text>
+<rect x="656.24" y="69" width="66.07999999999998" height="24" rx="5" fill="#0a0a0a" stroke="#262626" />
+<text x="689.28" y="85" font-size="12" font-weight="400" fill="#fafafa" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">WebFlux</text>
+<rect x="728.3199999999999" y="69" width="51.199999999999996" height="24" rx="5" fill="#0a0a0a" stroke="#262626" />
+<text x="753.92" y="85" font-size="12" font-weight="400" fill="#fafafa" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">Netty</text>
+<text x="460" y="116" font-size="12" font-weight="400" fill="#a1a1aa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">云原生与可观测 · CLOUD NATIVE</text>
+<rect x="460" y="125" width="88.39999999999999" height="24" rx="5" fill="#0a0a0a" stroke="#262626" />
+<text x="504.2" y="141" font-size="12" font-weight="400" fill="#fafafa" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">Kubernetes</text>
+<rect x="554.4" y="125" width="88.39999999999999" height="24" rx="5" fill="#0a0a0a" stroke="#262626" />
+<text x="598.6" y="141" font-size="12" font-weight="400" fill="#fafafa" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">Prometheus</text>
+<rect x="648.8" y="125" width="110.71999999999998" height="24" rx="5" fill="#0a0a0a" stroke="#262626" />
+<text x="704.16" y="141" font-size="12" font-weight="400" fill="#fafafa" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">OpenTelemetry</text>
+<rect x="765.52" y="125" width="58.63999999999999" height="24" rx="5" fill="#0a0a0a" stroke="#262626" />
+<text x="794.84" y="141" font-size="12" font-weight="400" fill="#fafafa" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">Docker</text>
+<text x="460" y="172" font-size="12" font-weight="400" fill="#a1a1aa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">AI Agent 与工程 · AGENT &amp; TOOLING</text>
+<rect x="460" y="181" width="36.32" height="24" rx="5" fill="#0a0a0a" stroke="#262626" />
+<text x="478.16" y="197" font-size="12" font-weight="400" fill="#fafafa" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">MCP</text>
+<rect x="502.32" y="181" width="58.63999999999999" height="24" rx="5" fill="#0a0a0a" stroke="#262626" />
+<text x="531.64" y="197" font-size="12" font-weight="400" fill="#fafafa" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">Python</text>
+<rect x="566.96" y="181" width="88.39999999999999" height="24" rx="5" fill="#0a0a0a" stroke="#262626" />
+<text x="611.1600000000001" y="197" font-size="12" font-weight="400" fill="#fafafa" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">TypeScript</text>
+<rect x="661.36" y="181" width="118.15999999999998" height="24" rx="5" fill="#0a0a0a" stroke="#262626" />
+<text x="720.44" y="197" font-size="12" font-weight="400" fill="#fafafa" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">GitHub Actions</text>
+</svg>

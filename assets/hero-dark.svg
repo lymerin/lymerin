@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="228" viewBox="0 0 860 228" role="img" aria-labelledby="title">
+<title id="title">Lymerin Profile Hero · 开源贡献与个人简介</title>
+<rect x="0.6" y="0.6" width="498.8" height="226.8" rx="12" fill="#111111" stroke="#262626" />
+<defs><radialGradient id="glow" cx="92%" cy="8%" r="65%"><stop offset="0" stop-color="#3b82f6" stop-opacity="0.22"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient></defs>
+<rect x="1.2" y="1.2" width="497.6" height="225.6" rx="11" fill="url(#glow)" stroke="none" />
+<text x="28" y="54" font-size="38" font-weight="700" fill="#fafafa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">Lymerin</text>
+<text x="216" y="52" font-size="14" font-weight="400" fill="#71717a" text-anchor="start" font-family="Cascadia Code, Consolas, Menlo, monospace">@lymerin</text>
+<rect x="28" y="72" width="158" height="36" rx="9" fill="#0a0a0a" stroke="#3f3f46" />
+<text x="107" y="95" font-size="14.5" font-weight="700" fill="#fafafa" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">厦门大学 · XMU</text>
+<rect x="198" y="72" width="232" height="36" rx="9" fill="#3fb950" stroke="#3fb950" fill-opacity="0.10" stroke-opacity="0.60" stroke-width="1.3"/>
+<circle cx="218" cy="90" r="4.2" fill="#3fb950"/>
+<text x="234" y="95" font-size="14.5" font-weight="700" fill="#fafafa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">Shopee（虾皮）· 实习生</text>
+<text x="28" y="142" font-size="14.5" font-weight="600" fill="#fafafa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">Java 后端 · API 网关与云原生基础架构</text>
+<text x="28" y="168" font-size="13" font-weight="400" fill="#a1a1aa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">专注网关弹性扩缩容、高并发治理与 AI Agent 工程。</text>
+<line x1="28" y1="184" x2="472" y2="184" stroke="#262626"/>
+<text x="28" y="206" font-size="12" font-weight="400" fill="#71717a" text-anchor="start" font-family="Cascadia Code, Consolas, Menlo, monospace">Apache ShenYu 开源贡献者 · 42 Merged PRs</text>
+<rect x="512.6" y="0.6" width="346.8" height="226.8" rx="12" fill="#111111" stroke="#262626" />
+<text x="538" y="34" font-size="12.5" font-weight="600" fill="#a1a1aa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">开源战绩 · VERIFIED IMPACT</text>
+<text x="538" y="88" font-size="38" font-weight="700" fill="#fafafa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">46</text>
+<text x="686" y="88" font-size="38" font-weight="700" fill="#fafafa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">+20.1k</text>
+<text x="538" y="120" font-size="12" font-weight="400" fill="#a1a1aa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">已合并 PR · Merged</text>
+<text x="686" y="120" font-size="12" font-weight="400" fill="#a1a1aa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">合入代码 · Lines</text>
+<line x1="538" y1="134" x2="834" y2="134" stroke="#262626"/>
+<text x="538" y="156" font-size="12" font-weight="400" fill="#fafafa" text-anchor="start" font-family="Cascadia Code, Consolas, Menlo, monospace">Apache ShenYu: 42 PRs · 9.0k stars</text>
+<text x="538" y="179" font-size="12" font-weight="400" fill="#a1a1aa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">覆盖 4 个上游项目 · 36.6k stars</text>
+<text x="538" y="202" font-size="12" font-weight="400" fill="#71717a" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">近一年活跃: 342 Commits / 88 PRs</text>
+</svg>

@@ -32,12 +32,12 @@ jobs:
         run: node scripts/update-profile.mjs
       - name: Commit updated profile
         run: |
-          if [ -z "$(git status --porcelain -- README.md data)" ]; then
+          if [ -z "$(git status --porcelain -- README.md data assets)" ]; then
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md data
+          git add README.md data assets
           git commit -m 'chore: refresh public profile statistics'
           git push
 
