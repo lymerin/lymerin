@@ -4,12 +4,7 @@
   <img alt="Lymerin Profile Hero" src="./assets/hero-dark.svg" width="100%">
 </picture>
 
-<p align="center">
-  <a href="https://github.com/apache/shenyu/pulls?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Alymerin%20repo%3Aapache%2Fshenyu"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-shenyu-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-shenyu-light.svg"><img alt="Apache ShenYu (42 PRs)" src="./assets/btn-shenyu-dark.svg" height="34"></picture></a>&nbsp;
-  <a href="https://github.com/pulls?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Alymerin%20repo%3Aapache%2Fshenyu%20repo%3ATencent%2FBrowserSkill%20repo%3ATencentCloud%2FOctop%20repo%3Aopen-telemetry%2Fopentelemetry-java-instrumentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-all-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-all-light.svg"><img alt="全部已合并 PR (46)" src="./assets/btn-all-dark.svg" height="34"></picture></a>&nbsp;
-  <a href="https://github.com/lymerin"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-github-light.svg"><img alt="GitHub" src="./assets/btn-github-dark.svg" height="34"></picture></a>&nbsp;
-  <a href="https://lymerinblog.z7.web.core.windows.net/zh-cn/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-blog-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-blog-light.svg"><img alt="博客 · lymerinblog.z7.web.core.windows.net/zh-cn/" src="./assets/btn-blog-dark.svg" height="34"></picture></a>
-</p>
+<a href="https://lymerinblog.z7.web.core.windows.net/zh-cn/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-blog-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-blog-light.svg"><img alt="技术博客 · lymerinblog.z7.web.core.windows.net/zh-cn/" src="./assets/btn-blog-dark.svg" width="100%"></picture></a>
 
 ### 01 / 开源社区贡献 · OPEN SOURCE CONTRIBUTIONS
 

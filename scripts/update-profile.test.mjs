@@ -173,7 +173,7 @@ test('XML escaping, Unicode truncation, and unresolved placeholder assertion', (
 
 test('checked-in outputs have no emoji, prohibited name, unresolved values, or text collisions', () => {
   const names = readdirSync(new URL('../assets/', import.meta.url)).filter(name => name.endsWith('.svg'));
-  assert.equal(names.length, 22);
+  assert.equal(names.length, 16);
   const assets = Object.fromEntries(names.map(name => [name, readFileSync(new URL(`../assets/${name}`, import.meta.url), 'utf8')]));
   const docs = ['README.md', 'profile.template.md'].map(name => readFileSync(new URL(`../${name}`, import.meta.url), 'utf8'));
   for (const content of [...docs, ...Object.values(assets)]) {

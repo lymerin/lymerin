@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="402" height="34" viewBox="0 0 402 34" role="img" aria-labelledby="title">
-<title id="title">博客 · lymerinblog.z7.web.core.windows.net/zh-cn/ →</title>
-<rect x="0.6" y="0.6" width="400.8" height="32.8" rx="10" fill="#111111" stroke="#3f3f46" />
-<text x="201" y="21.5" font-size="12" font-weight="500" fill="#fafafa" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">博客 · lymerinblog.z7.web.core.windows.net/zh-cn/ →</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="44" viewBox="0 0 860 44" role="img" aria-labelledby="title">
+<title id="title">技术博客 · lymerinblog.z7.web.core.windows.net/zh-cn/</title>
+<rect x="0.6" y="0.6" width="858.8" height="42.8" rx="12" fill="#111111" stroke="#3f3f46" />
+<text x="22" y="26.5" font-size="13" font-weight="600" fill="#fafafa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">技术博客 · BLOG</text>
+<text x="156" y="26.5" font-size="12.5" font-weight="400" fill="#a1a1aa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">记录开源排查、网关架构与 AI Agent 工程笔记</text>
+<text x="838" y="26.5" font-size="12" font-weight="400" fill="#58a6ff" text-anchor="end" font-family="Cascadia Code, Consolas, Menlo, monospace">lymerinblog.z7.web.core.windows.net/zh-cn/ →</text>
 </svg>

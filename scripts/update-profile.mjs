@@ -331,6 +331,15 @@ function button(p, label, { accent = false } = {}) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="34" viewBox="0 0 ${width} 34" role="img" aria-labelledby="title">\n<title id="title">${xml(safeLabel)}</title>\n<rect x="0.6" y="0.6" width="${width - 1.2}" height="32.8" rx="10" fill="${p.card}" stroke="${accent ? p.strong : p.border}" />\n<text x="${width / 2}" y="21.5" font-size="12" font-weight="500" fill="${p.fg}" text-anchor="middle" font-family="${xml(sans)}">${xml(safeLabel)}</text>\n</svg>\n`;
 }
 
+function blogBar(p) {
+  const s = canvas(44, '技术博客 · lymerinblog.z7.web.core.windows.net/zh-cn/', p);
+  s.card(0, 0, 860, 44, true);
+  s.text(22, 26.5, '技术博客 · BLOG', { size: 13, weight: 600, maxWidth: 128 });
+  s.text(156, 26.5, '记录开源排查、网关架构与 AI Agent 工程笔记', { size: 12.5, color: p.muted, maxWidth: 340 });
+  s.text(838, 26.5, 'lymerinblog.z7.web.core.windows.net/zh-cn/ →', { size: 12, color: p.link, anchor: 'end', font: mono, maxWidth: 340 });
+  return s.finish();
+}
+
 export function render(snapshot, template) {
   const data = model(snapshot);
   const values = { 'total.count': data.total.count,
@@ -348,10 +357,7 @@ export function render(snapshot, template) {
     assets[`hero-${theme}.svg`] = hero(palette, data);
     assets[`oss-${theme}.svg`] = oss(palette, data);
     assets[`bottom-${theme}.svg`] = bottom(palette, data);
-    assets[`btn-shenyu-${theme}.svg`] = button(palette, `Apache ShenYu (${data.shenyu.count} PRs)`);
-    assets[`btn-all-${theme}.svg`] = button(palette, `全部已合并 PR (${data.total.count})`);
-    assets[`btn-github-${theme}.svg`] = button(palette, 'GitHub');
-    assets[`btn-blog-${theme}.svg`] = button(palette, '博客 · lymerinblog.z7.web.core.windows.net/zh-cn/ →', { accent: true });
+    assets[`btn-blog-${theme}.svg`] = blogBar(palette);
     assets[`btn-repo-shenyu-${theme}.svg`] = button(palette, `apache/shenyu (${data.shenyu.count})`);
     assets[`btn-repo-octop-${theme}.svg`] = button(palette, `TencentCloud/Octop (${data.octop.count})`);
     assets[`btn-repo-browserskill-${theme}.svg`] = button(palette, `Tencent/BrowserSkill (${data.browserskill.count})`);
