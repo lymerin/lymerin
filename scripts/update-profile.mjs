@@ -332,12 +332,12 @@ function repoButton(p, label, count) {
   const labelW = textWidth(safeLabel, size);
   const dotW = textWidth('·', size);
   const countW = textWidth(countText, size);
-  const gap = 6;
+  const gap = 5;
   const contentW = labelW + gap + dotW + gap + countW;
-  const width = Math.ceil(contentW + 26);
+  const width = Math.ceil(contentW + 22);
   const startX = (width - contentW) / 2;
   const title = `${safeLabel} · ${countText}`;
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="38" viewBox="0 0 ${width} 38" role="img" aria-labelledby="title">\n<title id="title">${xml(title)}</title>\n<rect x="0.6" y="0.6" width="${width - 1.2}" height="36.8" rx="11" fill="${p.card}" stroke="${p.border}" />\n<text x="${startX}" y="23.5" font-size="${size}" font-weight="500" fill="${p.fg}" text-anchor="start" font-family="${xml(sans)}">${xml(safeLabel)}</text>\n<text x="${startX + labelW + gap}" y="23.5" font-size="${size}" font-weight="600" fill="${p.dim}" text-anchor="start" font-family="${xml(sans)}">·</text>\n<text x="${startX + labelW + gap + dotW + gap}" y="23.5" font-size="${size}" font-weight="700" fill="${p.green}" text-anchor="start" font-family="${xml(mono)}">${xml(countText)}</text>\n</svg>\n`;
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="36" viewBox="0 0 ${width} 36" role="img" aria-labelledby="title">\n<title id="title">${xml(title)}</title>\n<rect x="0.6" y="0.6" width="${width - 1.2}" height="34.8" rx="10" fill="${p.card}" stroke="${p.border}" />\n<text x="${startX}" y="22.5" font-size="${size}" font-weight="500" fill="${p.fg}" text-anchor="start" font-family="${xml(sans)}">${xml(safeLabel)}</text>\n<text x="${startX + labelW + gap}" y="22.5" font-size="${size}" font-weight="600" fill="${p.dim}" text-anchor="start" font-family="${xml(sans)}">·</text>\n<text x="${startX + labelW + gap + dotW + gap}" y="22.5" font-size="${size}" font-weight="700" fill="${p.green}" text-anchor="start" font-family="${xml(mono)}">${xml(countText)}</text>\n</svg>\n`;
 }
 
 function blogBar(p) {
@@ -367,10 +367,10 @@ export function render(snapshot, template) {
     assets[`oss-${theme}.svg`] = oss(palette, data);
     assets[`bottom-${theme}.svg`] = bottom(palette, data);
     assets[`btn-blog-${theme}.svg`] = blogBar(palette);
-    assets[`btn-repo-shenyu-${theme}.svg`] = repoButton(palette, 'apache/shenyu', data.shenyu.count);
-    assets[`btn-repo-octop-${theme}.svg`] = repoButton(palette, 'TencentCloud/Octop', data.octop.count);
-    assets[`btn-repo-browserskill-${theme}.svg`] = repoButton(palette, 'Tencent/BrowserSkill', data.browserskill.count);
-    assets[`btn-repo-opentelemetry-${theme}.svg`] = repoButton(palette, 'OpenTelemetry Java', data.opentelemetry.count);
+    assets[`pill-shenyu-${theme}.svg`] = repoButton(palette, 'apache/shenyu', data.shenyu.count);
+    assets[`pill-octop-${theme}.svg`] = repoButton(palette, 'TencentCloud/Octop', data.octop.count);
+    assets[`pill-browserskill-${theme}.svg`] = repoButton(palette, 'Tencent/BrowserSkill', data.browserskill.count);
+    assets[`pill-opentelemetry-${theme}.svg`] = repoButton(palette, 'OpenTelemetry Java', data.opentelemetry.count);
   }
   return { readme, assets };
 }

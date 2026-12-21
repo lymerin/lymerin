@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="194" height="36" viewBox="0 0 194 36" role="img" aria-labelledby="title">
+<title id="title">OpenTelemetry Java · 1</title>
+<rect x="0.6" y="0.6" width="192.8" height="34.8" rx="10" fill="#111111" stroke="#262626" />
+<text x="11.399999999999991" y="22.5" font-size="13" font-weight="500" fill="#fafafa" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">OpenTelemetry Java</text>
+<text x="161.48000000000002" y="22.5" font-size="13" font-weight="600" fill="#71717a" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">·</text>
+<text x="174.54000000000002" y="22.5" font-size="13" font-weight="700" fill="#3fb950" text-anchor="start" font-family="Cascadia Code, Consolas, Menlo, monospace">1</text>
+</svg>
