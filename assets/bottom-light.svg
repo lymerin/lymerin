@@ -5,22 +5,22 @@
 <text x="22" y="32" font-size="12.5" font-weight="600" fill="#52525b" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">各仓库合入代码占比 · MERGED ADDITIONS</text>
 <rect x="22" y="51" width="378" height="10" rx="5" fill="#e4e4e7" stroke="none" />
 <defs><clipPath id="bar"><rect x="22" y="51" width="378" height="10" rx="5"/></clipPath></defs>
-<rect x="22" y="51" width="332.56025475171657" height="10" rx="0" fill="#09090b" stroke="none" clip-path="url(#bar)"/>
+<rect x="22" y="51" width="334.83267158252977" height="10" rx="0" fill="#09090b" stroke="none" clip-path="url(#bar)"/>
 <rect x="22" y="83" width="10" height="10" rx="2" fill="#09090b" stroke="none" />
 <text x="40" y="92" font-size="12" font-weight="400" fill="#09090b" text-anchor="start" font-family="Cascadia Code, Consolas, Menlo, monospace">apache/shenyu</text>
-<text x="400" y="92" font-size="12" font-weight="400" fill="#52525b" text-anchor="end" font-family="Cascadia Code, Consolas, Menlo, monospace">88.0% (+17,682)</text>
-<rect x="354.56025475171657" y="51" width="22.193253060005972" height="10" rx="0" fill="#52525b" stroke="none" clip-path="url(#bar)"/>
+<text x="400" y="92" font-size="12" font-weight="400" fill="#52525b" text-anchor="end" font-family="Cascadia Code, Consolas, Menlo, monospace">88.6% (+18,740)</text>
+<rect x="356.83267158252977" y="51" width="21.083380601247875" height="10" rx="0" fill="#52525b" stroke="none" clip-path="url(#bar)"/>
 <rect x="22" y="113" width="10" height="10" rx="2" fill="#52525b" stroke="none" />
 <text x="40" y="122" font-size="12" font-weight="400" fill="#09090b" text-anchor="start" font-family="Cascadia Code, Consolas, Menlo, monospace">TencentCloud/Octop</text>
-<text x="400" y="122" font-size="12" font-weight="400" fill="#52525b" text-anchor="end" font-family="Cascadia Code, Consolas, Menlo, monospace">5.9% (+1,180)</text>
-<rect x="376.75350781172256" y="51" width="17.961488705343815" height="10" rx="0" fill="#71717a" stroke="none" clip-path="url(#bar)"/>
+<text x="400" y="122" font-size="12" font-weight="400" fill="#52525b" text-anchor="end" font-family="Cascadia Code, Consolas, Menlo, monospace">5.6% (+1,180)</text>
+<rect x="377.91605218377765" y="51" width="17.063244469654" height="10" rx="0" fill="#71717a" stroke="none" clip-path="url(#bar)"/>
 <rect x="22" y="143" width="10" height="10" rx="2" fill="#71717a" stroke="none" />
 <text x="40" y="152" font-size="12" font-weight="400" fill="#09090b" text-anchor="start" font-family="Cascadia Code, Consolas, Menlo, monospace">opentelemetry-java</text>
-<text x="400" y="152" font-size="12" font-weight="400" fill="#52525b" text-anchor="end" font-family="Cascadia Code, Consolas, Menlo, monospace">4.8% (+955)</text>
-<rect x="394.71499651706637" y="51" width="5.285003482933625" height="10" rx="0" fill="#a1a1aa" stroke="none" clip-path="url(#bar)"/>
+<text x="400" y="152" font-size="12" font-weight="400" fill="#52525b" text-anchor="end" font-family="Cascadia Code, Consolas, Menlo, monospace">4.5% (+955)</text>
+<rect x="394.9792966534317" y="51" width="5.020703346568349" height="10" rx="0" fill="#a1a1aa" stroke="none" clip-path="url(#bar)"/>
 <rect x="22" y="173" width="10" height="10" rx="2" fill="#a1a1aa" stroke="none" />
 <text x="40" y="182" font-size="12" font-weight="400" fill="#09090b" text-anchor="start" font-family="Cascadia Code, Consolas, Menlo, monospace">Tencent/BrowserSkill</text>
-<text x="400" y="182" font-size="12" font-weight="400" fill="#52525b" text-anchor="end" font-family="Cascadia Code, Consolas, Menlo, monospace">1.4% (+281)</text>
+<text x="400" y="182" font-size="12" font-weight="400" fill="#52525b" text-anchor="end" font-family="Cascadia Code, Consolas, Menlo, monospace">1.3% (+281)</text>
 <rect x="438.6" y="0.6" width="420.8" height="212.8" rx="12" fill="#ffffff" stroke="#e4e4e7" />
 <text x="460" y="32" font-size="12.5" font-weight="600" fill="#52525b" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">技术栈 · TECH STACK</text>
 <text x="460" y="60" font-size="12" font-weight="400" fill="#52525b" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">后端与网关 · BACKEND &amp; GATEWAY</text>
