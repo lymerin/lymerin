@@ -41,4 +41,4 @@
   <img alt="贡献分布与技术栈 · Distribution & Tech Stack" src="./assets/bottom-dark.svg" width="100%">
 </picture>
 
-<sub>仅统计公开已合并 PR · 更新于 2026-12-25 · <a href="https://lymerinblog.z7.web.core.windows.net/zh-cn/">lymerinblog.z7.web.core.windows.net</a></sub>
+<sub>仅统计公开已合并 PR · 更新于 2026-12-26 · <a href="https://lymerinblog.z7.web.core.windows.net/zh-cn/">lymerinblog.z7.web.core.windows.net</a></sub>
