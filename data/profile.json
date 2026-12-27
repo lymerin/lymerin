@@ -1,12 +1,12 @@
 {
   "login": "lymerin",
-  "updated": "2026-12-26T07:22:06.319Z",
+  "updated": "2026-12-27T07:22:28.497Z",
   "activity": {
     "startedAt": "2025-12-21T00:00:00Z",
-    "endedAt": "2026-12-26T23:59:59Z",
-    "totalCommitContributions": 352,
+    "endedAt": "2026-12-27T23:59:59Z",
+    "totalCommitContributions": 353,
     "totalPullRequestContributions": 90,
-    "updated": "2026-12-26T07:22:06.319Z"
+    "updated": "2026-12-27T07:22:28.497Z"
   },
   "repositories": [
     {
@@ -14,8 +14,16 @@
       "repository": "apache/shenyu",
       "label": "apache/shenyu",
       "stargazerCount": 8964,
-      "count": 43,
+      "count": 44,
       "prs": [
+        {
+          "number": 8718,
+          "title": "docs(autoscaling): add Kubernetes HPA/KEDA examples, durable spec, and fix default request_count metric",
+          "url": "https://github.com/apache/shenyu/pull/8718",
+          "mergedAt": "2026-12-26T14:10:08Z",
+          "additions": 623,
+          "deletions": 59
+        },
         {
           "number": 9305,
           "title": "feat(admin): add rule-metric source freshness probe guard for scale-down",
@@ -366,7 +374,7 @@
       "key": "browserskill",
       "repository": "Tencent/BrowserSkill",
       "label": "Tencent/BrowserSkill",
-      "stargazerCount": 11237,
+      "stargazerCount": 11248,
       "count": 2,
       "prs": [
         {
@@ -391,7 +399,7 @@
       "key": "octop",
       "repository": "TencentCloud/Octop",
       "label": "TencentCloud/Octop",
-      "stargazerCount": 14033,
+      "stargazerCount": 14057,
       "count": 1,
       "prs": [
         {
