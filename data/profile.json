@@ -1,21 +1,29 @@
 {
   "login": "lymerin",
-  "updated": "2026-12-29T08:25:41.095Z",
+  "updated": "2026-12-30T08:00:05.776Z",
   "activity": {
     "startedAt": "2025-12-28T00:00:00Z",
-    "endedAt": "2026-12-29T23:59:59Z",
-    "totalCommitContributions": 154,
-    "totalPullRequestContributions": 92,
-    "updated": "2026-12-29T08:25:41.095Z"
+    "endedAt": "2026-12-30T23:59:59Z",
+    "totalCommitContributions": 155,
+    "totalPullRequestContributions": 93,
+    "updated": "2026-12-30T08:00:05.776Z"
   },
   "repositories": [
     {
       "key": "shenyu",
       "repository": "apache/shenyu",
       "label": "apache/shenyu",
-      "stargazerCount": 8968,
-      "count": 44,
+      "stargazerCount": 8970,
+      "count": 45,
       "prs": [
+        {
+          "number": 9373,
+          "title": "fix(k8s): scope Ingress selector upstream updates by backend Service and port",
+          "url": "https://github.com/apache/shenyu/pull/9373",
+          "mergedAt": "2026-12-29T10:52:04Z",
+          "additions": 3097,
+          "deletions": 1344
+        },
         {
           "number": 8718,
           "title": "docs(autoscaling): add Kubernetes HPA/KEDA examples, durable spec, and fix default request_count metric",
@@ -374,7 +382,7 @@
       "key": "browserskill",
       "repository": "Tencent/BrowserSkill",
       "label": "Tencent/BrowserSkill",
-      "stargazerCount": 11272,
+      "stargazerCount": 11282,
       "count": 2,
       "prs": [
         {
@@ -399,7 +407,7 @@
       "key": "octop",
       "repository": "TencentCloud/Octop",
       "label": "TencentCloud/Octop",
-      "stargazerCount": 14098,
+      "stargazerCount": 14117,
       "count": 1,
       "prs": [
         {
